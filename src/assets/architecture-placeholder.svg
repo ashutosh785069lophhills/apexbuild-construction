@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Architectural image placeholder</title>
+  <desc id="desc">Abstract architectural composition of modern building forms in stone and charcoal tones.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#59645b"/>
+      <stop offset="1" stop-color="#222a25"/>
+    </linearGradient>
+    <linearGradient id="concrete" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#d8d1c5"/>
+      <stop offset="1" stop-color="#938f84"/>
+    </linearGradient>
+  </defs>
+  <rect width="1800" height="1200" fill="url(#sky)"/>
+  <circle cx="1330" cy="270" r="180" fill="#d8d1c5" opacity=".16"/>
+  <path d="M0 890 430 600 760 790 1120 520 1800 820V1200H0Z" fill="#1b211d" opacity=".55"/>
+  <path d="M220 1200V510L610 350V1200Z" fill="#8c9188"/>
+  <path d="M610 1200V270L1220 420V1200Z" fill="url(#concrete)"/>
+  <path d="M1220 1200V490L1570 350V1200Z" fill="#777e74"/>
+  <path d="M610 270 1220 420 1220 500 610 350Z" fill="#e3ddd2"/>
+  <path d="M220 510 610 350 610 430 220 590Z" fill="#b9b5aa"/>
+  <path d="M1220 490 1570 350 1570 430 1220 570Z" fill="#a9a99c"/>
+  <g fill="#27312b">
+    <rect x="300" y="650" width="95" height="270"/>
+    <rect x="435" y="595" width="95" height="325"/>
+    <rect x="700" y="470" width="150" height="390"/>
+    <rect x="900" y="520" width="150" height="340"/>
+    <rect x="1290" y="650" width="95" height="300"/>
+    <rect x="1430" y="590" width="80" height="360"/>
+  </g>
+  <g fill="#d8d1c5" opacity=".38">
+    <rect x="300" y="650" width="95" height="8"/>
+    <rect x="435" y="595" width="95" height="8"/>
+    <rect x="700" y="470" width="150" height="8"/>
+    <rect x="900" y="520" width="150" height="8"/>
+  </g>
+  <path d="M0 1060H1800" stroke="#e6e0d5" stroke-opacity=".24" stroke-width="2"/>
+  <path d="M0 1100H1800" stroke="#e6e0d5" stroke-opacity=".12" stroke-width="2"/>
+</svg>

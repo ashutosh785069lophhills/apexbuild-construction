@@ -21,22 +21,43 @@ The consultation form is not connected to a live submission service. Do not repr
 - Apper's runtime SDK and project adapter
 - CSS-based responsive design and motion
 
+The project intentionally avoids adding a dedicated animation library until a specific interaction requires one.
+
 ## Local development
 
 1. Install Node.js and npm.
 2. Clone this repository.
-3. Install packages with `npm install`.
+3. Install packages:
+
+   ```bash
+   npm install
+   ```
+
 4. Copy `.env.example` to `.env`.
-5. Obtain the correct Apper runtime values from the Apper project settings and place them in your local `.env`.
-6. Start the development server with `npm run dev`.
-7. Build with `npm run build`.
-8. Preview with `npm run preview`.
+5. Obtain the correct Apper project runtime values from the Apper project settings and place them in your local `.env` file.
+6. Start the Vite development server:
+
+   ```bash
+   npm run dev
+   ```
+
+7. Create a production build:
+
+   ```bash
+   npm run build
+   ```
+
+8. Preview a production build:
+
+   ```bash
+   npm run preview
+   ```
 
 ### Apper runtime dependency
 
-This source references the Apper SDK CDN and Apper's runtime adapter. A standalone copy may require an accessible SDK runtime and valid project configuration. The values in `.env.example` are placeholders, not working credentials.
+This source currently references the Apper SDK CDN and Apper's runtime adapter. A standalone copy may require an accessible SDK runtime and valid project configuration. The placeholder values in `.env.example` are not working credentials.
 
-Before deploying outside Apper, verify the SDK loading and adapter requirements and replace platform-dependent services where necessary. Do not assume an Apper-hosted project can be deployed independently without this work.
+Before deploying outside Apper, verify the SDK loading and adapter requirements and replace platform-dependent services where necessary. Do not assume that an Apper-hosted project can be deployed independently without this work.
 
 ## Environment variables
 
@@ -62,17 +83,13 @@ The initial hero artwork is an original SVG placeholder. Replace it with properl
 
 Repository: https://github.com/ashutosh785069lophhills/apexbuild-construction
 
-This repository contains a source snapshot exported from the Apper project. This workflow does not configure automatic two-way synchronization. Changes made in Apper must be committed to GitHub as a separate handoff step unless a native repository connection is configured in the Apper dashboard.
+This repository is a source snapshot exported from the Apper project. The available Apper integration in this workflow does not expose a confirmed automatic two-way repository-sync action. Changes made in Apper must therefore be committed to GitHub as a separate handoff step unless a native repository connection is configured in the Apper dashboard.
 
 ## Known limitations
 
 - Business contact details and service areas are placeholders.
 - No database is connected.
 - No live enquiry endpoint or email notification service is configured.
-- Sample portfolio items will be demonstration concepts.
+- Concept imagery and project narratives are demonstrations.
 - Apper runtime services may need adaptation for independent hosting.
 - Browser compatibility, accessibility, and performance testing remain to be completed.
-
-## Source snapshot note
-
-The platform's starter mock-user file is intentionally excluded from this public repository because it contains password-like demo authentication fields. The public marketing site does not require demo login credentials.
