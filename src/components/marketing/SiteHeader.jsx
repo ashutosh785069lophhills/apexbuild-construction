@@ -1,19 +1,32 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 
 const navigation = [
   { label: "About", href: "/#about" },
   { label: "Services", href: "/#services" },
-  { label: "Projects", href: "/#projects" },
+  { label: "Concepts", href: "/#projects" },
   { label: "Our process", href: "/#process" }
 ];
 
 export default function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const menuButtonRef = useRef(null);
 
   function closeMenu() {
     setMenuOpen(false);
   }
+
+  useEffect(() => {
+    function handleKeyDown(event) {
+      if (event.key === "Escape" && menuOpen) {
+        setMenuOpen(false);
+        menuButtonRef.current?.focus();
+      }
+    }
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [menuOpen]);
 
   return (
     <header className="ab-header">
@@ -29,10 +42,12 @@ export default function SiteHeader() {
         </Link>
 
         <button
+          ref={menuButtonRef}
           className="ab-menu-toggle"
           type="button"
           aria-expanded={menuOpen}
           aria-controls="primary-navigation"
+          aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
           onClick={() => setMenuOpen((open) => !open)}
         >
           <span>{menuOpen ? "Close" : "Menu"}</span>
@@ -43,7 +58,7 @@ export default function SiteHeader() {
         </button>
 
         <nav
-          className={`ab-navigation${menuOpen ? " is-open" : ""}`}
+          className={"ab-navigation" + (menuOpen ? " is-open" : "")}
           id="primary-navigation"
           aria-label="Primary navigation"
         >
@@ -62,7 +77,7 @@ export default function SiteHeader() {
             to="/#contact"
             onClick={closeMenu}
           >
-            Start a conversation <span aria-hidden="true">↗</span>
+            Discuss a project <span aria-hidden="true">↗</span>
           </Link>
         </nav>
       </div>

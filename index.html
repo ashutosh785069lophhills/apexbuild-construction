@@ -3,7 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ApexBuild Construction</title>
+    <title>ApexBuild Construction | Thoughtful Building &amp; Renovation</title>
+    <meta
+      name="description"
+      content="ApexBuild Construction website concept presenting residential construction, commercial construction, extensions, renovations and project planning."
+    />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <script>
       // Apply the theme before first paint so the loader and the app share one background.
@@ -31,7 +35,7 @@
       // instead of looking frozen; the whole block is removed with #root's children on first render.
       (function () {
         function note(text) { var el = document.getElementById('app-loading'); if (!el) return; var p = el.querySelector('.note'); if (!p) { p = document.createElement('span'); p.className = 'note'; p.style.cssText = 'font-size:12px;opacity:.7;max-width:22rem;text-align:center'; el.appendChild(p); } p.textContent = text; }
-        setTimeout(function () { note('Starting up\u2026 the first open can take a few seconds.'); }, 3000);
+        setTimeout(function () { note('Starting up\\u2026 the first open can take a few seconds.'); }, 3000);
         setTimeout(function () { note('Still loading. If this continues, check your connection and refresh.'); }, 12000);
       })();
     </script>

@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 const footerLinks = [
   { label: "About", href: "/#about" },
   { label: "Services", href: "/#services" },
-  { label: "Projects", href: "/#projects" },
+  { label: "Concepts", href: "/#projects" },
   { label: "Our process", href: "/#process" },
   { label: "Contact", href: "/#contact" }
 ];
@@ -34,6 +34,9 @@ export default function SiteFooter() {
           <p>
             Thoughtful planning, clear communication and careful attention
             to the spaces people use every day.
+          </p>
+          <p className="ab-footer__disclaimer">
+            Demonstration website · No enquiry form connected
           </p>
         </div>
       </div>
