@@ -1,0 +1,29 @@
+name: Build Verification
+
+on:
+  push:
+    branches:
+      - milestone-2-homepage
+
+permissions:
+  contents: read
+
+jobs:
+  production-build:
+    name: Install dependencies and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Run production build
+        run: npm run build
